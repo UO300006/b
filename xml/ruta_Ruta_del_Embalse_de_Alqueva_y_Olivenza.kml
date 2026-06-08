@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Castillo de Olivenza</name>
+      <description>Fortaleza medieval.</description>
+      <Point>
+        <coordinates>-7.1,38.6833,270.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Iglesia Santa María Magdalena</name>
+      <description>Templo gótico-manuelino.</description>
+      <Point>
+        <coordinates>-7.101,38.6825,268.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puente de Ajuda</name>
+      <description>Puente histórico fronterizo.</description>
+      <Point>
+        <coordinates>-7.195,38.745,230.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mirador de Alqueva</name>
+      <description>Vista panorámica del embalse.</description>
+      <Point>
+        <coordinates>-7.26,38.79,245.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Centro de Interpretación de Alqueva</name>
+      <description>Espacio divulgativo sobre el embalse.</description>
+      <Point>
+        <coordinates>-7.255,38.788,242.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Ruta: Ruta del Embalse de Alqueva y Olivenza</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>-7.1,38.6833,270.0
+-7.101,38.6825,268.0
+-7.195,38.745,230.0
+-7.26,38.79,245.0
+-7.255,38.788,242.0
+-7.1,38.6833,270.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#ff0000ff</color>
+          <width>2</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

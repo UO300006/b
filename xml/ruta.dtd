@@ -1,0 +1,105 @@
+<!ELEMENT rutas (ruta+)>
+
+<!ELEMENT ruta (
+    nombre,
+    tipo,
+    transporte,
+    fechaInicio?,
+    horaInicio?,
+    duracion,
+    agencia,
+    descripcion,
+    personasAdecuadas,
+    lugarInicio,
+    direccionInicio,
+    coordenadasInicio,
+    referencias,
+    recomendacion,
+    hitos,
+    planimetria,
+    altimetria
+)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT transporte (#PCDATA)>
+<!ELEMENT fechaInicio (#PCDATA)>
+<!ELEMENT horaInicio (#PCDATA)>
+<!ELEMENT duracion (#PCDATA)>
+<!ELEMENT agencia (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT personasAdecuadas (#PCDATA)>
+<!ELEMENT lugarInicio (#PCDATA)>
+<!ELEMENT direccionInicio (#PCDATA)>
+<!ELEMENT recomendacion (#PCDATA)>
+<!ELEMENT planimetria (#PCDATA)>
+<!ELEMENT altimetria (#PCDATA)>
+
+<!-- Coordenadas -->
+
+<!ELEMENT coordenadasInicio (
+    longitud,
+    latitud,
+    altitud
+)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+
+<!-- Referencias -->
+
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+
+<!ELEMENT referencia (#PCDATA)>
+
+<!-- Hitos -->
+
+<!ELEMENT hitos (hito, hito, hito, hito, hito+)>
+
+<!ELEMENT hito (
+    nombreHito,
+    descripcionHito,
+    coordenadasHito,
+    distancia,
+    fotografias,
+    videos?
+)>
+
+<!ELEMENT nombreHito (#PCDATA)>
+<!ELEMENT descripcionHito (#PCDATA)>
+
+<!ELEMENT coordenadasHito (
+    longitud,
+    latitud,
+    altitud
+)>
+
+<!-- Distancia -->
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia
+    unidad CDATA #REQUIRED
+>
+
+<!-- Fotografías -->
+
+<!ELEMENT fotografias (
+    fotografia,
+    fotografia?,
+    fotografia?,
+    fotografia?,
+    fotografia?
+)>
+
+<!ELEMENT fotografia (#PCDATA)>
+
+<!-- Vídeos -->
+
+<!ELEMENT videos (
+    video?,
+    video?,
+    video?
+)>
+
+<!ELEMENT video (#PCDATA)>

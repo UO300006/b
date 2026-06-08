@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400">
+  <style>
+    .grafico { font-family: Arial, sans-serif; font-size: 12px; }
+    .titulo { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+    .eje-etiqueta { font-family: Arial, sans-serif; font-size: 11px; }
+  </style>
+  <rect width="1200" height="400" fill="white" stroke="black" stroke-width="1"/>
+  <!-- Área de altimetría (relleno) -->
+  <polygon fill="rgba(100, 150, 255, 0.3)" points="80,300 80.0,60.0 347.5,72.0 615.0,300.0 882.5,210.0 1150.0,228.0 1150.0,300" />
+  <!-- Línea de altimetría -->
+  <polyline fill="none" stroke="#0066cc" stroke-width="3" points="80.0,60.0 347.5,72.0 615.0,300.0 882.5,210.0 1150.0,228.0" />
+  <!-- Puntos de hitos -->
+  <circle cx="80.0" cy="60.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="80.0" y="45.0" text-anchor="middle" class="grafico">270m</text>
+  <circle cx="347.5" cy="72.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="347.5" y="57.0" text-anchor="middle" class="grafico">268m</text>
+  <circle cx="615.0" cy="300.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="615.0" y="285.0" text-anchor="middle" class="grafico">230m</text>
+  <circle cx="882.5" cy="210.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="882.5" y="195.0" text-anchor="middle" class="grafico">245m</text>
+  <circle cx="1150.0" cy="228.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="1150.0" y="213.0" text-anchor="middle" class="grafico">242m</text>
+  <!-- Ejes -->
+  <line x1="80" y1="300" x2="1150" y2="300" stroke="black" stroke-width="2"/>
+  <line x1="80" y1="60" x2="80" y2="300" stroke="black" stroke-width="2"/>
+  <!-- Etiquetas del eje Y (altitudes) -->
+  <line x1="75" y1="300.0" x2="80" y2="300.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="305.0" text-anchor="end" class="eje-etiqueta">230m</text>
+  <line x1="75" y1="252.0" x2="80" y2="252.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="257.0" text-anchor="end" class="eje-etiqueta">238m</text>
+  <line x1="75" y1="204.0" x2="80" y2="204.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="209.0" text-anchor="end" class="eje-etiqueta">246m</text>
+  <line x1="75" y1="156.0" x2="80" y2="156.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="161.0" text-anchor="end" class="eje-etiqueta">254m</text>
+  <line x1="75" y1="108.0" x2="80" y2="108.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="113.0" text-anchor="end" class="eje-etiqueta">262m</text>
+  <line x1="75" y1="60.0" x2="80" y2="60.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="65.0" text-anchor="end" class="eje-etiqueta">270m</text>
+  <!-- Etiquetas del eje X (hitos) -->
+  <g transform="translate(80.0, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Castillo de Oli...</text>
+  </g>
+  <g transform="translate(347.5, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Iglesia Santa M...</text>
+  </g>
+  <g transform="translate(615.0, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Puente de Ajuda</text>
+  </g>
+  <g transform="translate(882.5, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Mirador de Alqu...</text>
+  </g>
+  <g transform="translate(1150.0, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Centro de Inter...</text>
+  </g>
+  <!-- Etiquetas de ejes -->
+  <text x="50" y="20" text-anchor="middle" class="grafico">Altitud (m)</text>
+  <text x="600.0" y="390" text-anchor="middle" class="grafico">Hitos</text>
+  <!-- Título -->
+  <text x="600.0" y="30" text-anchor="middle" class="titulo">Perfil de Altimetría: Ruta del Embalse de Alqueva y Olivenza</text>
+</svg>

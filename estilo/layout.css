@@ -1,0 +1,344 @@
+/* ============================================================
+   LAYOUT.CSS - MAQUETACIÓN Y POSICIONAMIENTO
+   Autor: Iyán Díaz Pereda
+   Descripción: Define propiedades de posicionamiento y maquetación
+                para todos los documentos del sitio web.
+                Garantiza adaptabilidad mediante media queries.
+                Solo se utilizan módulos CSS autorizados:
+                - Flexible Box Layout (Flexbox)
+                - Grid Layout
+                - Multi-column Layout
+   ============================================================ */
+
+/* ============================================================
+   MAQUETACIÓN GENERAL - ANCHO Y POSICIONAMIENTO
+   ============================================================ */
+
+/* Especificidad: 0,0,1 */
+/* main: Contenedor principal del contenido */
+main {
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+
+/* Especificidad: 0,0,1 */
+/* table: Ancho 100% para responsividad */
+table {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* ============================================================
+   MAQUETACIÓN DEL HEADER - FLEXBOX
+   ============================================================ */
+
+/* Especificidad: 0,0,1 */
+/* header: Contenedor flexbox para el encabezado */
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2em;
+    flex-wrap: wrap;
+}
+
+/* ADVERTENCIA W3C: Propiedades column-gap y row-gap definidas
+   implícitamente mediante la propiedad shorthand "gap".
+   Esto es INTENCIONADO y forma parte de Flexible Box Layout.
+   El validador avisa sobre propiedades internas pero no es error. */
+
+/* Especificidad: 0,0,2 */
+/* header nav: Navegación con flexbox */
+header nav {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+    flex-wrap: wrap;
+}
+
+/* Especificidad: 0,0,3 */
+/* header nav a: Enlaces en navegación con flexbox */
+header nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ============================================================
+   MAQUETACIÓN DE FORMULARIOS
+   ============================================================ */
+
+/* Especificidad: 0,0,2 */
+form label {
+    display: block;
+}
+
+/* Especificidad: 0,0,2 */
+form small {
+    display: block;
+}
+
+/* Especificidad: 0,0,14 */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="tel"],
+form input[type="date"],
+form input[type="number"],
+form select,
+form textarea {
+    width: 100%;
+    max-width: 25rem;
+    box-sizing: border-box;
+}
+
+/* Especificidad: 0,0,2 */
+form textarea {
+    resize: vertical;
+    min-height: 6.25rem;
+}
+
+/* ============================================================
+   MAQUETACIÓN DEL PRESUPUESTO - FLEXBOX
+   ============================================================ */
+
+/* Especificidad: 0,0,22 */
+section[data-tipo="presupuesto"] article p {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ============================================================
+   MAQUETACIÓN RESPONSIVA - MEDIA QUERIES
+   ============================================================
+   Punto de quiebre: 49.9375em (máximo para dispositivos móviles)
+   Este es el punto donde cambia el layout de escritorio a móvil.
+   ============================================================ */
+
+@media (max-width: 49.9375em) {
+
+    /* Especificidad: 0,0,1 */
+    /* header - Redefinición para móvil */
+    header {
+        /* REDEFINICIÓN INTENCIONADA de flex-direction
+           Cambio de row (escritorio) a column (móvil)
+           Esto es CORRECTO y necesario para responsividad.
+           La cascada CSS permite que media queries sobrescriban
+           propiedades definidas fuera de ellas. */
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5em;
+    }
+
+    /* Especificidad: 0,0,2 */
+    /* header nav - Redefinición para móvil */
+    header nav {
+        /* REDEFINICIÓN INTENCIONADA de flex-direction y gap
+           Cambio de row a column, y gap reducido de 0.5em a 0.2em.
+           Esto mejora la usabilidad en pantallas pequeñas. */
+        flex-direction: column;
+        gap: 0.2em;
+    }
+
+    /* Especificidad: 0,0,3 */
+    /* header nav a - Mantiene flexbox en móvil */
+    header nav a {
+        justify-content: flex-start;
+    }
+
+    /* Especificidad: 0,0,2 */
+    /* header + p - Migas de pan (breadcrumb) */
+    header + p,
+    body > p:first-of-type {
+        /* Se ocultan las migas de pan en móvil para ahorrar espacio */
+        display: none;
+    }
+
+    /* Especificidad: 0,0,1 */
+    /* main - Ancho 100% en móvil */
+    main {
+        width: 100%;
+    }
+
+    /* Especificidad: 0,0,1 */
+    /* video - Adaptable en móvil */
+    video {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    /* Especificidad: 0,0,1 */
+    /* audio - Adaptable en móvil */
+    audio {
+        width: 100%;
+    }
+
+    /* Especificidad: 0,0,2 */
+    /* main > section > img - Imágenes responsivas */
+    main > section > img {
+        width: 100%;
+        height: auto;
+        max-height: 70vh;
+        object-fit: contain;
+    }
+
+    /* Especificidad: 0,0,1 */
+    /* section - Ajustes para móvil */
+    section {
+        margin: 0.5em;
+        padding: 0.5em;
+    }
+
+    /* Especificidad: 0,0,1 */
+    /* table - Scroll horizontal en móvil */
+    table {
+        font-size: 0.9em;
+    }
+
+}
+
+/* ============================================================
+   MAQUETACIÓN PARA MAPAS Y CONTENIDO ESPECIAL
+   ============================================================ */
+
+/* Especificidad: 0,0,2 */
+/* section > div - Contenedor para mapas (excepción permitida) */
+section > div {
+    width: 100%;
+    height: 50em;
+    overflow: hidden;
+    border: 0.125rem solid #1d3557;
+    position: relative;
+}
+
+/* Especificidad: 0,0,3 */
+/* section > div > div - Div interno del mapa (Mapbox) */
+section > div > div {
+    width: 100%;
+    height: 100%;
+}
+
+/* EXCEPCIÓN PERMITIDA: Uso de div como selector
+   Los requisitos especifican: "Se permite el uso del selector div
+   en los estilos de CSS asociados a los mapas dinámicos."
+   Este div contiene mapas generados dinámicamente con JavaScript. */
+
+/* Especificidad: 0,0,3 */
+/* section > div > iframe - iframe del mapa */
+section > div > iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Especificidad: 0,0,3 */
+/* section > div > svg - SVG superpuesto en el mapa */
+section > div > svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* ============================================================
+   MAQUETACIÓN PARA SVG DE ALTIMETRÍA
+   ============================================================ */
+
+/* Especificidad: 0,0,2 */
+/* section > section > svg - SVG de altimetría */
+section > section > svg {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    margin-top: 0.625rem;
+    margin-bottom: 1.25rem;
+}
+
+/* ============================================================
+   RESPONSIVIDAD PARA CONTENIDO - MEDIA QUERY 37.5em
+   ============================================================
+   Punto de quiebre adicional para tablets y dispositivos pequeños
+   ============================================================ */
+
+@media (max-width: 37.5em) {
+
+    /* Especificidad: 0,0,1 */
+    /* header - Ajustes adicionales para pantallas muy pequeñas */
+    header {
+        gap: 0.3em;
+    }
+
+    /* Especificidad: 0,0,2 */
+    /* header nav - Espacio mínimo */
+    header nav {
+        gap: 0.1em;
+    }
+
+    /* Especificidad: 0,0,2 */
+    /* section > div - Altura reducida para pantallas pequeñas */
+    section > div {
+        height: 30em;
+    }
+
+    /* Especificidad: 0,0,1 */
+    /* body - Márgenes reducidos */
+    body {
+        padding: 0.25em;
+        margin: 0.25em;
+    }
+
+}
+
+/* ============================================================
+   RESPONSIVIDAD PARA ESCRITORIO GRANDE - MEDIA QUERY 75em
+   ============================================================
+   Optimizaciones para pantallas grandes (escritorio, TV)
+   ============================================================ */
+
+@media (min-width: 75em) {
+
+    /* Especificidad: 0,0,1 */
+    /* body - Ancho máximo para grandes pantallas */
+    body {
+        max-width: 75rem;
+        margin: 0.5em auto;
+    }
+
+    /* Especificidad: 0,0,2 */
+    /* section > div - Altura optimizada para grandes pantallas */
+    section > div {
+        height: 70em;
+    }
+
+}
+
+/* ============================================================
+   DOCUMENTACIÓN DE ADVERTENCIAS W3C Y REDEFINICIONES
+   ============================================================
+
+   1. LÍNEAS 34-39 (header - flex-direction en @media)
+      Redefinición intencional de flex-direction de 'row' a 'column'
+      Razón: Adaptabilidad para pantallas pequeñas
+      Estado: CORRECTO - No es error, es funcionalidad esperada
+
+   2. LÍNEAS 44-47 (header nav - flex-direction en @media)
+      Redefinición intencional de flex-direction de 'row' a 'column'
+      Razón: Adaptabilidad para pantallas pequeñas
+      Estado: CORRECTO - Mejora usabilidad en móvil
+
+   3. LÍNEA 13 (gap en header)
+      Propiedades column-gap y row-gap definidas implícitamente
+      Razón: La propiedad shorthand 'gap' incluye ambas internamente
+      Estado: AVISO W3C - No es error, es funcionamiento normal
+
+   4. LÍNEA 45 (gap en header nav)
+      Misma causa que el aviso anterior
+      Razón: Propiedad shorthand 'gap'
+      Estado: AVISO W3C - No es error, es funcionamiento normal
+
+   ============================================================ */

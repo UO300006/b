@@ -1,0 +1,163 @@
+1. Número mínimo de rutas
+DTD
+<!ELEMENT rutas (ruta+)>
+
+Permite una o más rutas.
+
+XSD
+<xs:element name="ruta"
+            minOccurs="3"
+            maxOccurs="unbounded"/>
+Motivo
+
+El enunciado exige explícitamente:
+
+"3 o más rutas"
+
+El DTD no puede expresar ese requisito.
+
+2. Fecha tipada
+DTD
+<!ELEMENT fechaInicio (#PCDATA)>
+
+Acepta cualquier texto.
+
+Ejemplos válidos:
+
+<fechaInicio>hola</fechaInicio>
+<fechaInicio>ayer</fechaInicio>
+XSD
+<xs:element name="fechaInicio" type="xs:date"/>
+
+Solo admite:
+
+<fechaInicio>2025-05-01</fechaInicio>
+3. Hora tipada
+DTD
+<!ELEMENT horaInicio (#PCDATA)>
+XSD
+<xs:element name="horaInicio" type="xs:time"/>
+
+Ejemplo:
+
+<horaInicio>09:30:00</horaInicio>
+4. URLs validadas
+DTD
+<!ELEMENT referencia (#PCDATA)>
+XSD
+<xs:element
+    name="referencia"
+    type="xs:anyURI"/>
+
+Permite validar enlaces web.
+
+5. Recomendación limitada de 0 a 10
+DTD
+<!ELEMENT recomendacion (#PCDATA)>
+
+Acepta:
+
+<recomendacion>200</recomendacion>
+XSD
+<xs:minInclusive value="0"/>
+<xs:maxInclusive value="10"/>
+
+Solo permite:
+
+0..10
+6. Coordenadas geográficas validadas
+DTD
+
+Solo texto.
+
+XSD
+Longitud
+-180 a 180
+Latitud
+-90 a 90
+Altitud
+-500 a 9000
+
+Esto evita coordenadas imposibles.
+
+7. Número mínimo de hitos
+DTD
+(hito,hito,hito,hito,hito+)
+XSD
+<xs:element name="hito"
+            minOccurs="5"
+            maxOccurs="unbounded"/>
+
+Expresa el requisito de forma más clara.
+
+8. Unidades de distancia controladas
+DTD
+<!ATTLIST distancia
+    unidad CDATA #REQUIRED>
+
+Permite:
+
+<distancia unidad="patatas">20</distancia>
+XSD
+<xs:enumeration value="m"/>
+<xs:enumeration value="km"/>
+
+Solo admite:
+
+m
+km
+9. Fotografías limitadas por extensión
+DTD
+<!ELEMENT fotografia (#PCDATA)>
+
+Acepta:
+
+<fotografia>texto.txt</fotografia>
+XSD
+
+Patrón:
+
+.*\.(jpg|jpeg|png|webp)
+
+Ejemplos válidos:
+
+foto.jpg
+foto.png
+foto.webp
+10. Vídeos limitados por extensión
+DTD
+<!ELEMENT video (#PCDATA)>
+XSD
+
+Patrón:
+
+.*\.(mp4|mpeg|avi|mov)
+
+Ejemplos válidos:
+
+video.mp4
+video.mpeg
+11. Número mínimo de referencias
+DTD
+(referencia,referencia,referencia+)
+XSD
+minOccurs="3"
+
+Más legible y mantenible.
+
+12. Reutilización mediante tipos complejos
+
+En el DTD se repetían estructuras como:
+
+(longitud,latitud,altitud)
+
+En el XSD se crea:
+
+<xs:complexType name="CoordenadasType">
+
+que se reutiliza tanto en:
+
+coordenadasInicio
+coordenadasHito
+
+Esto reduce duplicación y mejora el mantenimiento del esquema.

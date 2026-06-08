@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rutas SYSTEM "ruta.dtd">
+
+<rutas>
+
+    <ruta>
+
+        <nombre>Ruta Monumental de Badajoz</nombre>
+        <tipo>Arquitectura y monumentos</tipo>
+        <transporte>A pie</transporte>
+
+        <fechaInicio>2025-05-01</fechaInicio>
+        <horaInicio>10:00:00</horaInicio>
+
+        <duracion>4 horas</duracion>
+        <agencia>Sin agencia</agencia>
+
+        <descripcion>
+            Recorrido por los principales monumentos históricos de la ciudad de Badajoz.
+        </descripcion>
+
+        <personasAdecuadas>Familias y público general</personasAdecuadas>
+
+        <lugarInicio>Plaza Alta</lugarInicio>
+        <direccionInicio>Plaza Alta, Badajoz</direccionInicio>
+
+        <coordenadasInicio>
+            <longitud>-6.9706</longitud>
+            <latitud>38.8786</latitud>
+            <altitud>190</altitud>
+        </coordenadasInicio>
+
+        <referencias>
+            <referencia>https://turismo.aytobadajoz.es</referencia>
+            <referencia>https://es.wikipedia.org/wiki/Alcazaba_de_Badajoz</referencia>
+            <referencia>https://www.turismoextremadura.com</referencia>
+        </referencias>
+
+        <recomendacion>9</recomendacion>
+
+        <hitos>
+
+            <hito>
+                <nombreHito>Plaza Alta</nombreHito>
+                <descripcionHito>Plaza histórica del casco antiguo.</descripcionHito>
+
+                <coordenadasHito>
+                    <longitud>-6.9706</longitud>
+                    <latitud>38.8786</latitud>
+                    <altitud>190</altitud>
+                </coordenadasHito>
+
+                <distancia unidad="m">0</distancia>
+
+                <fotografias>
+                    <fotografia>plaza_alta.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Alcazaba de Badajoz</nombreHito>
+                <descripcionHito>Fortaleza árabe del siglo IX.</descripcionHito>
+
+                <coordenadasHito>
+                    <longitud>-6.9695</longitud>
+                    <latitud>38.8800</latitud>
+                    <altitud>205</altitud>
+                </coordenadasHito>
+
+                <distancia unidad="m">200</distancia>
+
+                <fotografias>
+                    <fotografia>alcazaba.jpg</fotografia>
+                    <fotografia>murallas.jpg</fotografia>
+                </fotografias>
+
+                <videos>
+                    <video>alcazaba360.mp4</video>
+                </videos>
+            </hito>
+
+            <hito>
+                <nombreHito>Torre de Espantaperros</nombreHito>
+                <descripcionHito>Torre almohade emblemática.</descripcionHito>
+
+                <coordenadasHito>
+                    <longitud>-6.9688</longitud>
+                    <latitud>38.8791</latitud>
+                    <altitud>200</altitud>
+                </coordenadasHito>
+
+                <distancia unidad="m">150</distancia>
+
+                <fotografias>
+                    <fotografia>espantaperros.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Catedral de San Juan Bautista</nombreHito>
+                <descripcionHito>Principal templo de Badajoz.</descripcionHito>
+
+                <coordenadasHito>
+                    <longitud>-6.9718</longitud>
+                    <latitud>38.8780</latitud>
+                    <altitud>188</altitud>
+                </coordenadasHito>
+
+                <distancia unidad="m">350</distancia>
+
+                <fotografias>
+                    <fotografia>catedral.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Puerta de Palmas</nombreHito>
+                <descripcionHito>Puerta monumental sobre el río Guadiana.</descripcionHito>
+
+                <coordenadasHito>
+                    <longitud>-6.9788</longitud>
+                    <latitud>38.8790</latitud>
+                    <altitud>184</altitud>
+                </coordenadasHito>
+
+                <distancia unidad="m">700</distancia>
+
+                <fotografias>
+                    <fotografia>puerta_palmas.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+        </hitos>
+
+        <planimetria>ruta_Ruta_Monumental_de_Badajoz.kml</planimetria>
+        <altimetria>altimetria_Ruta_Monumental_de_Badajoz.svg</altimetria>
+
+    </ruta>
+
+    <ruta>
+
+        <nombre>Ruta del Embalse de Alqueva y Olivenza</nombre>
+        <tipo>Paisajística</tipo>
+        <transporte>Bicicleta</transporte>
+
+        <duracion>1 día</duracion>
+        <agencia>NaturaTur</agencia>
+
+        <descripcion>
+            Ruta cicloturista entre Olivenza y el entorno del embalse de Alqueva.
+        </descripcion>
+
+        <personasAdecuadas>Personas en buena forma física</personasAdecuadas>
+
+        <lugarInicio>Castillo de Olivenza</lugarInicio>
+        <direccionInicio>Plaza Santa María, Olivenza</direccionInicio>
+
+        <coordenadasInicio>
+            <longitud>-7.1000</longitud>
+            <latitud>38.6833</latitud>
+            <altitud>270</altitud>
+        </coordenadasInicio>
+
+        <referencias>
+            <referencia>https://www.olivenza.es</referencia>
+            <referencia>https://www.alqueva.com</referencia>
+            <referencia>https://www.turismoextremadura.com</referencia>
+        </referencias>
+
+        <recomendacion>8</recomendacion>
+
+        <hitos>
+
+            <hito>
+                <nombreHito>Castillo de Olivenza</nombreHito>
+                <descripcionHito>Fortaleza medieval.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-7.1000</longitud>
+                    <latitud>38.6833</latitud>
+                    <altitud>270</altitud>
+                </coordenadasHito>
+                <distancia unidad="m">0</distancia>
+                <fotografias>
+                    <fotografia>castillo_olivenza.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Iglesia Santa María Magdalena</nombreHito>
+                <descripcionHito>Templo gótico-manuelino.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-7.1010</longitud>
+                    <latitud>38.6825</latitud>
+                    <altitud>268</altitud>
+                </coordenadasHito>
+                <distancia unidad="m">120</distancia>
+                <fotografias>
+                    <fotografia>magdalena.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Puente de Ajuda</nombreHito>
+                <descripcionHito>Puente histórico fronterizo.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-7.1950</longitud>
+                    <latitud>38.7450</latitud>
+                    <altitud>230</altitud>
+                </coordenadasHito>
+                <distancia unidad="km">12</distancia>
+                <fotografias>
+                    <fotografia>puente_ajuda.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Mirador de Alqueva</nombreHito>
+                <descripcionHito>Vista panorámica del embalse.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-7.2600</longitud>
+                    <latitud>38.7900</latitud>
+                    <altitud>245</altitud>
+                </coordenadasHito>
+                <distancia unidad="km">8</distancia>
+                <fotografias>
+                    <fotografia>mirador_alqueva.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Centro de Interpretación de Alqueva</nombreHito>
+                <descripcionHito>Espacio divulgativo sobre el embalse.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-7.2550</longitud>
+                    <latitud>38.7880</latitud>
+                    <altitud>242</altitud>
+                </coordenadasHito>
+                <distancia unidad="m">600</distancia>
+                <fotografias>
+                    <fotografia>centro_alqueva.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+        </hitos>
+
+        <planimetria>ruta_Ruta_del_Embalse_de_Alqueva_y_Olivenza.kml</planimetria>
+        <altimetria>altimetria_Ruta_del_Embalse_de_Alqueva_y_Olivenza.svg</altimetria>
+
+    </ruta>
+
+    <ruta>
+
+        <nombre>Ruta Senderista de La Serena</nombre>
+        <tipo>Senderismo</tipo>
+        <transporte>A pie</transporte>
+
+        <duracion>6 horas</duracion>
+        <agencia>Sin agencia</agencia>
+
+        <descripcion>
+            Ruta por los paisajes naturales de la comarca de La Serena.
+        </descripcion>
+
+        <personasAdecuadas>Personas en buena forma física</personasAdecuadas>
+
+        <lugarInicio>Castuera</lugarInicio>
+        <direccionInicio>Plaza de España, Castuera</direccionInicio>
+
+        <coordenadasInicio>
+            <longitud>-5.5450</longitud>
+            <latitud>38.7220</latitud>
+            <altitud>510</altitud>
+        </coordenadasInicio>
+
+        <referencias>
+            <referencia>https://www.castuera.es</referencia>
+            <referencia>https://es.wikipedia.org/wiki/La_Serena</referencia>
+            <referencia>https://www.turismoextremadura.com</referencia>
+        </referencias>
+
+        <recomendacion>8</recomendacion>
+
+        <hitos>
+
+            <hito>
+                <nombreHito>Plaza de España</nombreHito>
+                <descripcionHito>Centro histórico de Castuera.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-5.5450</longitud>
+                    <latitud>38.7220</latitud>
+                    <altitud>510</altitud>
+                </coordenadasHito>
+                <distancia unidad="m">0</distancia>
+                <fotografias>
+                    <fotografia>castuera.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Ermita de Belén</nombreHito>
+                <descripcionHito>Ermita tradicional de la comarca.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-5.5600</longitud>
+                    <latitud>38.7300</latitud>
+                    <altitud>530</altitud>
+                </coordenadasHito>
+                <distancia unidad="m">1800</distancia>
+                <fotografias>
+                    <fotografia>ermita_belen.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Mirador de La Serena</nombreHito>
+                <descripcionHito>Vista panorámica de la comarca.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-5.5900</longitud>
+                    <latitud>38.7500</latitud>
+                    <altitud>610</altitud>
+                </coordenadasHito>
+                <distancia unidad="km">3.5</distancia>
+                <fotografias>
+                    <fotografia>mirador_serena.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Dehesa Tradicional</nombreHito>
+                <descripcionHito>Paisaje característico extremeño.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-5.6100</longitud>
+                    <latitud>38.7600</latitud>
+                    <altitud>590</altitud>
+                </coordenadasHito>
+                <distancia unidad="km">2.2</distancia>
+                <fotografias>
+                    <fotografia>dehesa.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+            <hito>
+                <nombreHito>Embalse de Zújar</nombreHito>
+                <descripcionHito>Gran embalse de la provincia.</descripcionHito>
+                <coordenadasHito>
+                    <longitud>-5.6500</longitud>
+                    <latitud>38.7800</latitud>
+                    <altitud>550</altitud>
+                </coordenadasHito>
+                <distancia unidad="km">4.8</distancia>
+                <fotografias>
+                    <fotografia>embalse_zujar.jpg</fotografia>
+                </fotografias>
+            </hito>
+
+        </hitos>
+
+        <planimetria>ruta_Ruta_Senderista_de_La_Serena.kml</planimetria>
+        <altimetria>altimetria_Ruta_Senderista_de_La_Serena.svg</altimetria>
+
+    </ruta>
+
+</rutas>

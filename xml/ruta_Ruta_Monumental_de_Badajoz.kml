@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Plaza Alta</name>
+      <description>Plaza histórica del casco antiguo.</description>
+      <Point>
+        <coordinates>-6.9706,38.8786,190.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcazaba de Badajoz</name>
+      <description>Fortaleza árabe del siglo IX.</description>
+      <Point>
+        <coordinates>-6.9695,38.88,205.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Torre de Espantaperros</name>
+      <description>Torre almohade emblemática.</description>
+      <Point>
+        <coordinates>-6.9688,38.8791,200.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Catedral de San Juan Bautista</name>
+      <description>Principal templo de Badajoz.</description>
+      <Point>
+        <coordinates>-6.9718,38.878,188.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerta de Palmas</name>
+      <description>Puerta monumental sobre el río Guadiana.</description>
+      <Point>
+        <coordinates>-6.9788,38.879,184.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Ruta: Ruta Monumental de Badajoz</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>-6.9706,38.8786,190.0
+-6.9695,38.88,205.0
+-6.9688,38.8791,200.0
+-6.9718,38.878,188.0
+-6.9788,38.879,184.0
+-6.9706,38.8786,190.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#ff0000ff</color>
+          <width>2</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

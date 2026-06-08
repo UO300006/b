@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400">
+  <style>
+    .grafico { font-family: Arial, sans-serif; font-size: 12px; }
+    .titulo { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+    .eje-etiqueta { font-family: Arial, sans-serif; font-size: 11px; }
+  </style>
+  <rect width="1200" height="400" fill="white" stroke="black" stroke-width="1"/>
+  <!-- Área de altimetría (relleno) -->
+  <polygon fill="rgba(100, 150, 255, 0.3)" points="80,300 80.0,231.42857142857144 347.5,60.0 615.0,117.14285714285714 882.5,254.28571428571428 1150.0,300.0 1150.0,300" />
+  <!-- Línea de altimetría -->
+  <polyline fill="none" stroke="#0066cc" stroke-width="3" points="80.0,231.42857142857144 347.5,60.0 615.0,117.14285714285714 882.5,254.28571428571428 1150.0,300.0" />
+  <!-- Puntos de hitos -->
+  <circle cx="80.0" cy="231.42857142857144" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="80.0" y="216.42857142857144" text-anchor="middle" class="grafico">190m</text>
+  <circle cx="347.5" cy="60.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="347.5" y="45.0" text-anchor="middle" class="grafico">205m</text>
+  <circle cx="615.0" cy="117.14285714285714" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="615.0" y="102.14285714285714" text-anchor="middle" class="grafico">200m</text>
+  <circle cx="882.5" cy="254.28571428571428" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="882.5" y="239.28571428571428" text-anchor="middle" class="grafico">188m</text>
+  <circle cx="1150.0" cy="300.0" r="4" fill="#ff6600" stroke="darkred" stroke-width="2"/>
+  <text x="1150.0" y="285.0" text-anchor="middle" class="grafico">184m</text>
+  <!-- Ejes -->
+  <line x1="80" y1="300" x2="1150" y2="300" stroke="black" stroke-width="2"/>
+  <line x1="80" y1="60" x2="80" y2="300" stroke="black" stroke-width="2"/>
+  <!-- Etiquetas del eje Y (altitudes) -->
+  <line x1="75" y1="300.0" x2="80" y2="300.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="305.0" text-anchor="end" class="eje-etiqueta">184m</text>
+  <line x1="75" y1="252.0" x2="80" y2="252.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="257.0" text-anchor="end" class="eje-etiqueta">188m</text>
+  <line x1="75" y1="204.0" x2="80" y2="204.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="209.0" text-anchor="end" class="eje-etiqueta">192m</text>
+  <line x1="75" y1="156.0" x2="80" y2="156.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="161.0" text-anchor="end" class="eje-etiqueta">196m</text>
+  <line x1="75" y1="108.0" x2="80" y2="108.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="113.0" text-anchor="end" class="eje-etiqueta">200m</text>
+  <line x1="75" y1="60.0" x2="80" y2="60.0" stroke="black" stroke-width="1"/>
+  <text x="70" y="65.0" text-anchor="end" class="eje-etiqueta">205m</text>
+  <!-- Etiquetas del eje X (hitos) -->
+  <g transform="translate(80.0, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Plaza Alta</text>
+  </g>
+  <g transform="translate(347.5, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Alcazaba de Bad...</text>
+  </g>
+  <g transform="translate(615.0, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Torre de Espant...</text>
+  </g>
+  <g transform="translate(882.5, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Catedral de San...</text>
+  </g>
+  <g transform="translate(1150.0, 315)">
+    <text x="0" y="0" text-anchor="middle" class="eje-etiqueta" transform="rotate(-45)">Puerta de Palma...</text>
+  </g>
+  <!-- Etiquetas de ejes -->
+  <text x="50" y="20" text-anchor="middle" class="grafico">Altitud (m)</text>
+  <text x="600.0" y="390" text-anchor="middle" class="grafico">Hitos</text>
+  <!-- Título -->
+  <text x="600.0" y="30" text-anchor="middle" class="titulo">Perfil de Altimetría: Ruta Monumental de Badajoz</text>
+</svg>

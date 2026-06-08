@@ -1,0 +1,150 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+	<!-- Datos que describen el documento -->
+	<meta charset="UTF-8" />
+
+	<title>Badajoz-Gastronomía</title>
+
+	<meta name="author" content="Iyán Díaz Pereda" />
+
+	<meta name="description"
+		content="Información sobre la gastronomía de Badajoz" />
+	<meta name="keywords" content="badajoz, gastronomía, comida, platos típicos" />
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+	<link rel="icon" type="image/vnd.microsoft.icon" href="multimedia/big.ico" />
+
+	<link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+	<link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+</head>
+
+<body>
+	<main>
+		<header>
+			<!-- Datos con el contenidos que aparece en el navegador -->
+			<h1><a href="index.html" title="BadajozDesktop">Badajoz Desktop</a></h1>
+			<nav>
+				<a href="index.html" title="Inicio del proyecto Badajoz-Desktop">Inicio</a>
+				<a href="gastronomia.html" class="active" title="Información de la gastronomía de Badajoz">Gastronomía</a>
+				<a href="rutas.html" title="Información de rutas en Badajoz">Rutas</a>
+				<a href="meteorologia.html" title="Información de la meteorologia">Meteorología</a>
+				<a href="reservas.php" title="Información de las reservas">Reservas</a>
+				<a href="juego.html" title="Información de juegos">Juegos</a>
+				<a href="ayuda.html" title="Ayuda del proyecto Badajoz-Desktop">Ayuda</a>
+			</nav>
+		</header>
+
+		<p>Estás en: <a href="index.html">Inicio</a> | <strong>Gastronomía</strong> </p>
+		<!-- 300006 mod 50 = 6 + 1 = 7 -->
+		<h2>Badajoz</h2>
+        <section>
+            <h3>Introducción a la gastronomía de Badajoz</h3>
+		    <p>La gastronomía de la provincia de Badajoz, en Extremadura, 
+                destaca notoriamente por su cocina contundente y tradicional.
+            </p>
+
+		    <p> 
+                Los productos derivados del ibérico, los embutidos y las carnes frescas 
+            conviven con platos como los guisos pastoriles y recetas heredadas de generaciones. B
+            adajoz presenta una influencia fronteriza con Portugal enriqueciendo así su tradución gastronómica.
+            </p>
+
+        </section>
+        <picture>
+				<source media="(max-width: 799px)" srcset="multimedia/badajoz-mobile.png" />
+				<source srcset="multimedia/badajoz.png" />
+				<img src="multimedia/badajoz.png" alt="Badajoz" />
+		</picture>
+		<section>
+			<h3>Productos emblemáticos</h3>
+			<ul>
+				<li>Vinos de la Ribera del Guadiana</li>
+				<li>Queso de Ibores</li>
+				<li>Derivados del cerdo ibérico: 
+                    <ul>
+                        <li>Jamón Ibérico Dehesa de Extremadura</li>
+                        <li>Chorizo Ibérico</li>
+                        <li>Morcilla patatera</li>
+                        <li>Lomo embuchado</li>
+                    </ul>
+                </li>
+			</ul>
+		</section>
+
+		<section>
+			<h3>Platos Tradicionales:</h3>
+			<ol>
+				<li>Migas extremeñas</li>
+				<li>Caldereta de cordero</li>
+				<li>Gazpacho extremeño</li>
+				<li>Sopa de Tomate</li>
+				<li>Cochinillo o presa ibérica a la brasa</li>
+			</ol>
+		</section>
+
+		<aside>
+			<h2>Conceptos:</h2>
+			<dl>
+				<dt>Cocina de dehesa</dt>
+				<dd>Basada en productos del entorno natural, especialmente el cerdo ibérico</dd>
+
+				<dt>Aprovechamiento tradicional</dt>
+				<dd>
+                    Uso integral del animal (matanza) y de los recursos naturales, reflejando una relación sostenible con el entorno.
+                </dd>
+
+				<dt>Gastronomía pastoril</dt>
+				<dd>
+                    Platos sencillos, energéticos y elaborados a partir de ingredientes básicos.
+                </dd>
+			</dl>
+
+		</aside>
+
+		<section>
+			<h3>Ingredientes de los platos típicos</h3>
+			<table>
+                <caption>Platos típicos de Extremadura y sus ingredientes principales</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" id="platos">Plato</th>
+                        <th scope="col" id="ingredientes">Ingredientes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" headers="platos">Migas Extremeñas</th>
+                        <td headers="ingredientes">Pan, ajo, pimentón y panceta</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" headers="platos">Caldereta de cordero</th>
+                        <td headers="ingredientes">Cordero, vino, ajo, laurel</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" headers="platos">Sopa de tomate</th>
+                        <td headers="ingredientes">Tomate, ajo, pimentón y pan</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" headers="platos">Cochinillo o presa ibérica a la brasa</th>
+                        <td headers="ingredientes">Cerdo ibérico, sal, pimentón y aceite de oliva</td>
+                    </tr>
+                </tbody>
+            </table>
+		</section>
+
+		<section>
+
+			<h3>Contenido Multimedia</h3>
+			<p> Receta Sopa de Tomate: </p>
+			<video controls>
+				<source src="multimedia/video.mp4" type="video/mp4" />
+				<source src="multimedia/video.webp" type="video/webp" />
+			</video>
+		</section>
+	</main>
+</body>
+</html>

@@ -1,0 +1,371 @@
+/* Establecemos tamaño de fuente base y herencia de fuentes */
+html {
+    font-size: 16px; /* Base para rem, pero solo aquí */
+}
+
+/* Especificidad: 0,0,1 */
+body {
+    background-color: #f1faee;
+    padding: 0.5em;
+    margin: 0.5em;
+    font-family: Arial, sans-serif; /* HERENCIA: todos los elementos heredan esta fuente */
+}
+
+/* Especificidad: 0,0,1 */
+header {
+    background-color: #1d3557;
+    color: #f1faee;
+    border-radius: 0.625rem;
+    box-shadow: 0.3125rem 0.3125rem 0.9375rem rgba(0, 0, 0, 0.5);
+    padding: 1em;
+}
+
+/* Especificidad: 0,0,1 */
+section {
+    background-color: #325971;
+    color: #f1faee;
+    border-radius: 0.625rem;
+    padding: 1em;
+    margin: 0.8em;
+    box-shadow: 0.3125rem 0.3125rem 0.9375rem rgba(0, 0, 0, 0.5);
+}
+
+/* Especificidad: 0,0,3 */
+section article {
+    background-color: #a8dadc;
+    border: 0.0625rem solid #1d3557;
+    padding: 1em;
+    margin: 0.5em 0;
+    border-radius: 0.3125rem;
+    color: #1d3557;
+}
+
+/* Especificidad: 0,0,1 */
+a {
+    color: #f1faee;
+    text-decoration-line: none;
+    padding: 0.5em 1em;
+}
+
+/* Especificidad: 0,0,2 */
+h1 a {
+    color: #a8dadc;
+    text-decoration-line: none;
+}
+
+
+/* Especificidad: 0,0,1 */
+p {
+    color: #1d3557;
+    margin: 1.5em;
+}
+
+/* Especificidad: 0,0,2 */
+section p {
+    color: #f1faee;
+    margin: 0.5em;
+    padding: 0.5em;
+}
+
+/* Especificidad: 0,0,2 */
+section h2 {
+    color: #f1faee;
+}
+
+
+/* Especificidad: 0,0,2 */
+section article p {
+    color: #1d3557;
+}
+
+/* Especificidad: 0,0,1 */
+h2 {
+    color: #1d3557;
+    margin: 0.5em;
+}
+
+/* Especificidad: 0,0,1 */
+h3 {
+    color: #f1faee;
+}
+
+/* Especificidad: 0,0,2 */
+section article h4 {
+    color: #1d3557;
+    margin: 0 0 0.5em 0;
+}
+
+/* Especificidad: 0,0,1 */
+aside {
+    color: #1d3557;
+    margin: 1.5em;
+}
+
+/* Especificidad: 0,0,1 */
+picture {
+    padding: 0.85em;
+}
+
+/* Estilos para la tabla (solo visuales) */
+/* Especificidad: 0,0,1 */
+table {
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    background-color: #f1faee;
+    color: #1d3557;
+    border-radius: 0.5rem;
+    box-shadow: 0.3125rem 0.3125rem 0.9375rem rgba(0, 0, 0, 0.5);
+}
+
+/* Especificidad: 0,0,1 */
+caption {
+    font-weight: bold;
+    text-align: left;
+    padding: 0.5em;
+    color: #f1faee;
+    background-color: #1d3557;
+    text-align: center;
+}
+
+/* Encabezado con tu azul oscuro principal */
+/* Especificidad: 0,0,2 */
+thead th {
+    background-color: #1d3557;
+    color: #f1faee;
+    padding: 0.625rem;
+    text-align: left;
+}
+
+/* Bordes suaves */
+/* Especificidad: 0,0,2 */
+th, td {
+    border: 0.0625rem solid #a8dadc;
+    padding: 0.625rem;
+    text-align: left;
+    color: #1d3557;
+}
+
+/* Resaltado suave para la columna de los platos */
+/* Especificidad: 0,0,2 */
+tbody th {
+    background-color: rgba(168, 218, 220, 0.2);
+    font-weight: bold;
+}
+
+/* Especificidad: 0,0,2 */
+p a {
+    color: #325971;
+}
+
+/* Especificidad: 0,0,10 */
+nav a.active {
+    background-color: #a8dadc;
+    color: #1d3557;
+    border-radius: 0.3125rem;
+}
+
+/* -------------------------------------------- */
+/* Estilos específicos para reservas.php (VISUALES) */
+/* -------------------------------------------- */
+
+/* Estilos para mensajes */
+/* Especificidad: 0,0,11 */
+section[data-tipo="mensaje"] {
+    padding: 1em;
+    margin: 1em 0;
+    border-radius: 0.3125rem;
+    border-left: 0.25rem solid #bee5eb;
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+/* Especificidad: 0,0,21 */
+section[data-tipo="mensaje"][data-estado="éxito"] {
+    background-color: #d4edda;
+    color: #155724;
+    border-left-color: #28a745;
+}
+
+/* Especificidad: 0,0,21 */
+section[data-tipo="mensaje"][data-estado="error"] {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left-color: #f5c6cb;
+}
+
+/* Estilos para formularios (solo visuales) */
+/* Especificidad: 0,0,2 */
+form label {
+    margin-bottom: 0.3em;
+    font-weight: bold;
+    color: #1d3557;
+    margin-top: 1em;
+}
+
+/* Especificidad: 0,0,3 */
+section form label {
+    color: #f1faee;
+}
+
+/* Especificidad: 0,0,14 */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="tel"],
+form input[type="date"],
+form input[type="number"],
+form select,
+form textarea {
+    padding: 0.5em;
+    border: 0.125rem solid #1d3557;
+    border-radius: 0.3125rem;
+}
+
+/* Especificidad: 0,0,25 */
+section form input[type="text"],
+section form input[type="email"],
+section form input[type="password"],
+section form input[type="tel"],
+section form input[type="date"],
+section form input[type="number"],
+section form select,
+section form textarea {
+    border-color: #a8dadc;
+    background-color: #f1faee;
+    color: #1d3557;
+}
+
+/* Especificidad: 0,0,2 */
+form small {
+    color: #325971;
+    margin-top: 0.3em;
+}
+
+/* Especificidad: 0,0,3 */
+section form small {
+    color: #a8dadc;
+}
+
+/* Especificidad: 0,0,2 */
+form button {
+    background-color: #1d3557;
+    color: #f1faee;
+    padding: 0.7em 1.5em;
+    border: none;
+    border-radius: 0.3125rem;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 1em;
+}
+
+/* Especificidad: 0,0,3 */
+form button:hover {
+    background-color: #325971;
+}
+
+/* Estilos para el último párrafo de los recursos (precio) */
+/* Especificidad: 0,0,16 */
+section[data-tipo="recursos"] article p:last-of-type {
+    font-weight: bold;
+    color: #325971;
+    font-size: 1.2em;
+}
+
+/* Estilos para la tabla de reservas (solo visuales) */
+/* Especificidad: 0,0,11 */
+section[data-tipo="reservas"] table {
+    background-color: #a8dadc;
+    margin: 1em 0;
+}
+
+/* Especificidad: 0,0,22 */
+section[data-tipo="reservas"] table thead th {
+    background-color: #325971;
+    color: #f1faee;
+}
+
+/* Estilos para los estados de las reservas */
+/* Especificidad: 0,0,22 */
+section[data-tipo="reservas"] table td span[data-estado="confirmada"] {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* Especificidad: 0,0,22 */
+section[data-tipo="reservas"] table td span[data-estado="pendiente"] {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+/* Especificidad: 0,0,22 */
+section[data-tipo="reservas"] table td span[data-estado="cancelada"] {
+    color: #f5222d;
+    font-weight: bold;
+}
+
+/* Estilos para el botón de cancelar */
+/* Especificidad: 0,0,13 */
+section form[data-tipo="cancelar"] button {
+    background-color: #f5222d;
+    padding: 0.3em 0.8em;
+    font-size: 0.9em;
+    margin-top: 0;
+}
+
+/* Especificidad: 0,0,24 */
+section form[data-tipo="cancelar"] button:hover {
+    background-color: #c41e3a;
+}
+
+/* Estilos para el presupuesto (solo visuales) */
+/* Especificidad: 0,0,11 */
+section[data-tipo="presupuesto"] article {
+    background-color: #a8dadc;
+    border: 0.125rem solid #325971;
+    padding: 1.5em;
+    border-radius: 0.3125rem;
+    margin: 1em 0;
+}
+
+/* Especificidad: 0,0,22 */
+section[data-tipo="presupuesto"] article p {
+    padding: 0.5em 0;
+    border-bottom: 0.0625rem solid #1d3557;
+    margin: 0;
+}
+
+/* Especificidad: 0,0,33 */
+section[data-tipo="presupuesto"] article p:last-of-type {
+    border-bottom: none;
+    padding: 0.7em 0;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #325971;
+}
+
+/* Estilos para el botón de volver */
+/* Especificidad: 0,0,13 */
+form[data-tipo="volver"] button {
+    background-color: #999;
+}
+
+/* Especificidad: 0,0,24 */
+form[data-tipo="volver"] button:hover {
+    background-color: #777;
+}
+
+/* Estilos para el menú de usuario */
+/* Especificidad: 0,0,11 */
+section[data-tipo="menu-usuario"] {
+    background-color: #325971;
+    padding: 1em;
+    margin: 1em 0;
+    border-radius: 0.3125rem;
+}
+
+/* Especificidad: 0,0,22 */
+section[data-tipo="menu-usuario"] nav a[data-activo="true"] {
+    background-color: #f1faee;
+    color: #1d3557;
+    border-radius: 0.3125rem;
+}
